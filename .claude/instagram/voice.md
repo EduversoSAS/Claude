@@ -10,7 +10,7 @@ ninguna fuente: no se inventa, se pregunta.
 
 - **Name:** Instituto Educativo Digital (IEDigital), cuenta institucional
 - **Handle:** @iedigital (perfil verificado el 16/12/2026: Instituto Educativo Digital, categoría Educación, 924 seguidores; bio actual: "Institución educativa aprobada por la Secretaría de Educación, ofrecemos básica primaria, secundaria y media, técnica laboral y escuela de idiomas")
-- **Sitio web:** iedigital.edu.co. Menú: Colegio Virtual, Técnicos Laborales, Soluciones institucionales, Preparación académica (Saber 11, Validación del bachillerato) y Escuela de idiomas.
+- **Sitio web:** iedigital.edu.co. Menú: Colegio Virtual, Técnicos Laborales, Soluciones institucionales, Preparación académica (Saber 11, Validación del bachillerato). La Escuela de idiomas existe en el sitio, pero no se promociona: no crear contenido ni responder como oferta activa.
 - **Dónde:** sede educativa en Cumaral, Meta. Sedes administrativas en Villavicencio y Bogotá.
 - **What I do, in one sentence:** Educación 100% virtual con clases en vivo y acompañamiento docente, en tres servicios distintos: Colegio Virtual, Técnicos Laborales (ETDH) y Curso de preparación para la prueba de validación del bachillerato.
 - **Servicios (no se mezclan en una misma pieza):**
@@ -78,7 +78,7 @@ Leyenda (ejemplo): "🎨 Si una persona necesita leer todo un diseño para enten
 ## Off limits
 
 - **Topics I do not post about:** por confirmar
-- **Clients, numbers or names I cannot say publicly:** no usar cifras, testimonios ni datos que no estén confirmados.
+- **Clients, numbers or names I cannot say publicly:** solo las cifras y testimonios de "Proof I can use". Cualquier otra cifra, testimonio o dato se pide antes.
 - **Claims I am not allowed to make:** no prometer empleo, ascenso, ingresos, ventas, contratación ni admisión. No equiparar un técnico laboral con una carrera universitaria ("no conduce a título profesional"). No decir "estudie cuando quiera" en Colegio ni en técnicos. No mencionar el certificado en video: se explica cuando la persona escribe. No mostrar tarifa, descuentos, fecha de inicio, horarios ni códigos en pantalla. Decir siempre que es virtual. No prometer que desaparecerán estrés, bullying ni dificultades académicas (Colegio). No decir que el instituto "da el título de bachiller" en la validación: lo da el ICFES. No repetir "ha cambiado la vida de miles de padres" sin confirmarlo.
 - **Cargos de referencia** de los brochures: se pueden mencionar en la base de conocimiento, nunca como promesa. En guion se habla de "apoyar" tareas.
 
@@ -91,7 +91,11 @@ Solo lo que aparece en las fuentes, y nada más:
 - Incluye IED English Campus (WATCH, LEARN, SPEAK, CONVERSE) e inteligencia artificial aplicada.
 - Programación: empieza desde cero. Diseño: se arma un portafolio. Todos los técnicos: práctica aplicada en cada módulo (talleres, casos, proyectos, simulaciones).
 - Colegio Virtual: Campus Virtual, CloudLabs (laboratorios virtuales en ciencias y matemáticas), opción de doble titulación en media.
-- Sin cifras de resultados ni testimonios: pídelos antes de usarlos.
+- Calidad certificada ISO 9001:2015 e ISO 21001:2018 (certificados por Bureau Veritas, según el sitio web).
+- **Cifras del sitio web (iedigital.edu.co, consultado el 16/12/2026), autorizadas por la institución:** +1065 estudiantes matriculados; +1111 beneficiarios capacitados; +80 proyectos formulados y financiados con capital semilla; +5 territorios impactados. Proyectos de Soluciones Institucionales (no son técnicos ni Colegio): CGR Doña Juana, +120 personas capacitadas; Alcaldía Los Mártires, +800 personas impactadas; Antonio Nariño, +600 mujeres capacitadas. Decir siempre "más de", con la fuente actualizada; no mezclar estas cifras con las de otro servicio.
+- **Cifras de los brochures:** 10 meses, 5 módulos de 2 meses, 1.008 horas, semestre de prácticas opcional.
+- **Testimonios del sitio web (autorizados por la institución):** Helen Borda Candela, estudiante de Bachillerato: "Aquí aprendí a ser autodisciplinada y a organizar mi tiempo. Este modelo virtual me prepara mejor para la universidad y para mis metas." Cristopher Ochoa Franco, estudiante de Undécimo grado: "La virtualidad del Instituto me dio un ambiente más tranquilo y flexible. El cambio mejoró mi bienestar y mis resultados académicos." María G., estudiante de Inglés: "Elegí estudiar virtual para dedicar tiempo a la música. El Instituto me dio disciplina, acompañamiento docente y herramientas para cumplir mis metas." Se citan textuales y con nombre como aparecen en el sitio. Los dos primeros son del Colegio Virtual; el tercero es de Inglés, servicio que no se promociona, así que no se usa en piezas.
+- No se prometen resultados con estos testimonios: son experiencias personales, no garantía.
 
 ## The ask
 
@@ -99,6 +103,7 @@ Solo lo que aparece en las fuentes, y nada más:
 - **What the button sends them:** al Bot prospectador de WhatsApp; luego Admisiones con costos, horarios, metodología y fecha de inicio.
 - **WhatsApp:** (+57) 304 623 7996 (de los brochures). Correo: contactenos@iedigital.edu.co.
 - **Videos de descubrimiento:** no piden matrícula. Objetivo: retención y audiencia de remarketing.
+- **Bio recomendada (por aplicar en Instagram):** incluir la validación del bachillerato, por ejemplo: "Colegio Virtual, técnicos laborales y curso de preparación para validar el bachillerato. Institución aprobada por la Secretaría de Educación del Meta." Es una propuesta; la edita usted en la app.
 - **Link en la Bio:** el sitio web iedigital.edu.co (confirmado). En orgánico se dice "el enlace en nuestra Bio" y lleva al sitio, no a un video explicativo.
 - **Público de remarketing:** solo quienes vieron el 75% o más del video de descubrimiento del mismo programa, sin ampliación de Meta y excluyendo contactos del CRM.
 
