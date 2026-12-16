@@ -10,6 +10,7 @@ ninguna fuente: no se inventa, se pregunta.
 
 - **Name:** Instituto Educativo Digital (IEDigital), cuenta institucional
 - **Handle:** @iedigital (perfil verificado el 16/12/2026: Instituto Educativo Digital, categoría Educación, 924 seguidores; bio actual: "Institución educativa aprobada por la Secretaría de Educación, ofrecemos básica primaria, secundaria y media, técnica laboral y escuela de idiomas")
+- **Cuenta verificada por API (16/12/2026):** @iedigital es la cuenta Business correcta (ID 27569979782661019). El sitio web enlaza a instagram.com/iedigitalco: ese enlace está mal y debe corregirse a instagram.com/iedigital.
 - **Sitio web:** iedigital.edu.co. Menú: Colegio Virtual, Técnicos Laborales, Soluciones institucionales, Preparación académica (Saber 11, Validación del bachillerato). La Escuela de idiomas existe en el sitio, pero no se promociona: no crear contenido ni responder como oferta activa.
 - **Dónde:** sede educativa en Cumaral, Meta. Sedes administrativas en Villavicencio y Bogotá.
 - **What I do, in one sentence:** Educación 100% virtual con clases en vivo y acompañamiento docente, en tres servicios distintos: Colegio Virtual, Técnicos Laborales (ETDH) y Curso de preparación para la prueba de validación del bachillerato.
@@ -170,3 +171,15 @@ Uso: responder con precisión en comentarios, DMs y respuestas. **Precios, descu
 - **Costo (no en video):** $480.000 con acceso a los 4 niveles, valor definido para 2027. Pago por PSE desde Q10 o efectivo en corresponsales Bancolombia (no en sucursal).
 - **Objeciones y respuestas:** "¿Eso es legal?" → el ICFES es quien valida y entrega el diploma. "¿Y si no paso?" → simulacros, talleres y acompañamiento; sin prometer aprobación. "No tengo tiempo" → estudia desde casa. "Hace años no estudio" → diagnóstico por simulacros. Tono sin juicio ni vergüenza.
 - **Proceso de continuidad:** quien valida puede después matricularse en un técnico laboral (requiere básica secundaria o media aprobada).
+
+---
+
+# Línea base de Instagram (16/12/2026, vía Composio)
+
+- 924 seguidores, 20 seguidos, 579 publicaciones. Último reel: 3 de diciembre.
+- Reels de descubrimiento del 10 de octubre (vistas / alcance / interacciones): Datos 536 / 315 / 21; Colegio Virtual 392 / 235 / 18; Administración 255 / 160 / 10; Diseño 248 / 166 / 8; Marketing 234 / 141 / 8; Software 213 / 142 / 12.
+- Reels del 3 de diciembre (Colegio Virtual): 222 / 124 / 8 y 145 / 91 / 8.
+- Mejor pieza reciente: publicación de felicitación por puntaje Saber 11 (1.134 vistas, 525 de alcance, 39 interacciones, 5 compartidos). Prueba social de un estudiante rinde más que explicación.
+- Guardados casi en cero en todas las piezas; compartidos 0 a 2.
+- Sin contenido de la validación del bachillerato en el feed.
+- Captions recientes (3 de diciembre) tutean y usan 10 o 11 hashtags: no siguen esta guía. Máximo 5 hashtags y "usted".
