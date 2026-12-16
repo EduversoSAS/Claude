@@ -210,4 +210,13 @@ Fuente oficial: `.claude/instagram/brand/M-GI-02_Manual_de_Imagen_IEDigital.pdf`
 - **Marcas de contenido existentes:** "IEDigital Conecta" (webinars gratuitos sobre IA), IED English Campus (WATCH, LEARN, SPEAK, CONVERSE).
 - **Reglas de video** (de sus guiones): persona hablando a cámara desde el segundo 0; textos, gráficos y sonidos solo complementan; 9:16, subtítulos palabra por palabra; nombre del programa visible hacia el segundo 28; cierre de marca discreto, sin promesa laboral.
 - **Colores y logo en Reels:** textos en pantalla en blanco sobre franja de color institucional o sobre azul marino; mostaza solo como resalte; coral para el dato clave. Logo y eslogan solo al inicio de la franja de cierre, nunca encima de la zona de la barra de Instagram (fuera de y<230 y y>1440 en 1080×1920).
-- **Pendiente:** plantillas de video (cortinilla de entrada y de cierre) y uso del avatar de HeyGen.
+- **Plantilla de video observada** en dos ejemplos terminados (Administración, 1080×1920, 28 s; Colegio Virtual, 1080×1350, 37 s). Es lo que se ve en los videos, no las instrucciones originales, que no tengo:
+  - Un hombre de saco azul grisáceo (Administración) o camisa de cuadros azules (Colegio) habla a cámara todo el video, sentado, con gestos de manos. Plano medio, sin cortes a otro personaje.
+  - Logo del instituto en una pastilla oscura redondeada, arriba (en Administración a la derecha; en Colegio a la izquierda), pequeño y fijo.
+  - Subtítulos de una a tres palabras en pastilla azul oscuro redondeada, centrados hacia la mitad inferior del cuadro; la palabra clave va en mostaza (a veces subrayada).
+  - Tarjeta inferior fija con "INSTITUTO EDUCATIVO DIGITAL · TÉCNICO LABORAL EN" y el nombre del programa en negrilla (Administración, Contabilidad y Finanzas), desde el inicio.
+  - Tarjetas de apoyo a un costado o al centro, una por idea, con ícono: aguamarina, mostaza o azul marino, con título en blanco y una línea de apoyo (Cartera: "Lo que te deben"; Tesorería: "Dinero disponible"; Docente presente / Clase en vivo / Seguimiento). Un gráfico simple de barras o una agenda semanal acompaña la pregunta del gancho.
+  - Cierre con botón aguamarina "Escríbanos por WhatsApp" y lista "LE CONTAMOS" con los ítems que aparecen uno a uno: costo, horarios, metodología, próxima fecha de inicio.
+  - Cierre de marca (Administración): pantalla azul marino oscuro con el logo a color y texto blanco al centro, patrón de puntos y una curva mostaza. Dura menos de 3 s.
+  - Efectos de sonido sutiles (archivo "editado_sfx"). El Colegio Virtual está en 4:5 (1080×1350), no en 9:16.
+- **Pendiente:** confirmar si el presentador es el avatar de HeyGen o una persona grabada, y recibir las instrucciones originales con las que se produjeron estos videos.
