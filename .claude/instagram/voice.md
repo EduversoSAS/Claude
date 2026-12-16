@@ -1,74 +1,167 @@
 # voice.md
 
-Fuentes: 4 leyendas de reels de @iedigital + documento "Guiones Remarketing ETDH y
-Colegio Final" (6 guiones hablados). Lo marcado "por confirmar" no aparece en
-ninguna de las dos: no se inventa, se pregunta.
+Fuentes: guiones de descubrimiento ETDH (20 de octubre de 2026, 5 programas), guion de
+descubrimiento del Colegio Virtual, 3 guiones/leyendas de remarketing ya existentes, buyer
+personas (Colegio Virtual, ETDH, Validación del bachillerato), FAQ A-MV-16, A-MV-18 y A-MV-05, y
+los 5 brochures de técnicos (15 de diciembre de 2026). Lo marcado "por confirmar" no aparece en
+ninguna fuente: no se inventa, se pregunta.
 
 ## Who I am
 
-- **Name:** Instituto Educativo Digital (cuenta institucional)
-- **Handle:** @iedigital (reels de 2026 en colaboración con @diegoapuerta)
-- **What I do, in one sentence:** Educación 100% virtual con acompañamiento docente: programas técnicos laborales (ETDH) y Colegio Virtual.
-- **Who I am talking to:**
-  - Jóvenes recién graduados que quieren iniciar un perfil (administrativo, tecnológico, digital, creativo).
-  - Adultos empleados o emprendedores que manejan pagos, cartera, reportes, redes o piezas de marca.
-  - Padres de familia que buscan una educación que se adapte al ritmo y la realidad de su familia.
-- **What I sell:** Seis programas. Cinco técnicos laborales: (1) Administración, Contabilidad y Finanzas; (2) Programación y Desarrollo de Software; (3) Marketing Digital, Ventas y Redes Sociales; (4) Gestión de Datos y Bases de Datos; (5) Diseño Gráfico, Contenido Digital y Publicidad. Y (6) Colegio Virtual. La venta ocurre en WhatsApp, con el Bot prospectador y luego Admisiones.
+- **Name:** Instituto Educativo Digital (IEDigital), cuenta institucional
+- **Handle:** @iedigital
+- **Dónde:** sede educativa en Cumaral, Meta. Sedes administrativas en Villavicencio y Bogotá.
+- **What I do, in one sentence:** Educación 100% virtual con clases en vivo y acompañamiento docente, en tres servicios distintos: Colegio Virtual, Técnicos Laborales (ETDH) y Curso de preparación para la prueba de validación del bachillerato.
+- **Servicios (no se mezclan en una misma pieza):**
+  1. **Colegio Virtual** (primaria, secundaria y media).
+  2. **5 Técnicos Laborales**: Administración, Contabilidad y Finanzas; Programación y Desarrollo de Software; Marketing Digital, Ventas y Redes Sociales; Gestión de Datos y Bases de Datos; Diseño Gráfico, Contenido Digital y Publicidad.
+  3. **Curso de preparación para la prueba de validación del bachillerato** (mayores de 18 años; el examen lo presenta el estudiante directamente ante el ICFES).
+- **Who I am talking to** (ver buyer personas):
+  - Colegio Virtual: madre, padre o acudiente digital, de 25 a 40 años, que busca continuidad educativa, flexibilidad y acompañamiento real. Decide el adulto; el estudiante influye.
+  - ETDH, perfil A: joven de 16 a 24 años en su primera formación; decide junto con su familia.
+  - ETDH, perfil B: adulto trabajador o emprendedor que maneja pagos, cartera, documentos, redes o piezas de marca; decide por sí mismo.
+  - Validación: adulto de 22 a 45 años (extendido 18 a 55) que no terminó el bachillerato, trabaja, y desconfía de ofertas de "bachillerato rápido".
+- **Where the sale happens:** WhatsApp, con el Bot prospectador y luego Admisiones.
 
 ## What I sound like
 
-- **Three of my own reels or captions that sound most like me:**
-  1. Guion hablado: "¿Sus ventas se mueven, pero usted no tiene claro qué pasa con la cartera, los gastos y la caja? En el Técnico Laboral en Administración, Contabilidad y Finanzas aprende a apoyar procesos de cartera, tesorería, nómina y documentación. Es virtual y con acompañamiento docente. Escríbanos por WhatsApp y le contamos costo, horarios, metodología y próxima fecha de inicio."
-  2. Guion hablado: "¿Quiere aprender programación, pero cree que necesita dominar las matemáticas para empezar?, escuche esto. … No necesita ser experto: empieza desde cero y es cien por ciento virtual. Toque el botón y escríbanos por WhatsApp: le contamos costos, horarios, metodología y próxima fecha de inicio."
-  3. Leyenda: "🎨 Si una persona necesita leer todo un diseño para entender qué ofrece, la pieza ya perdió atención. Diseñar no es llenar un espacio: es decidir qué debe verse primero, qué debe entenderse después y qué idea debe permanecer. 👁️ Vea cómo la jerarquía visual transforma la forma de comunicar una idea."
-- **On camera I am:** profesional y cercano, directo, sin gritar ni chiste. Habla a cámara desde el segundo 0, siempre. Los textos e imágenes complementan su imagen y su voz; nunca abren un video.
-- **Registro:** **"usted"** siempre ("escríbanos", "le contamos", "toque el botón", "escuche esto"). No tutear en piezas de ventas. (Un reel antiguo de enero de 2025 usaba "tú"; ya no.)
-- **Words I actually use:** virtual, cien por ciento virtual, acompañamiento docente, aprende a…, empieza desde cero, sirve si está empezando…, le contamos, escríbanos por WhatsApp, toque el botón, próxima fecha de inicio, clases en vivo, Campus Virtual, CloudLabs, English Campus, inteligencia artificial aplicada, proceso, siguiente paso, jerarquía.
-- **Words I would never say out loud:** "estudie cuando quiera" (hay sesiones en vivo obligatorias), "garantizado", "empleo asegurado", "admisión asegurada", "ingresos"; no mencionar el certificado (se explica cuando la persona escribe); no decir tarifa, fecha ni horarios en video (solo se invita a preguntarlos); nada de "stop scrolling", "hola chicos".
+- **Tratamiento:** **"usted"** siempre, en voz y en texto ("escríbanos", "le contamos", "toque el botón", "escuche esto"). No tutear, ni en la validación. (Los brochures usan "tú"; no se copian a guiones ni captions.)
+- **Español de Colombia.** Palabras de uso común, sin regionalismos de otros países ni jerga forzada.
+- **On camera I am:** profesional y cercano, directo, sin gritar ni chiste. Habla a cámara desde el segundo 0, siempre. Los textos, gráficos, imágenes y sonidos complementan su imagen y su voz; nunca abren un video ni la sustituyen.
+- **Face on camera:** siempre (avatar de HeyGen, el mismo avatar y voz; no cambiarlo para corregir retención).
+- **Voiceover or to-camera:** a cámara. Texto para HeyGen = solo texto hablado; rótulos, botón, logo y sonidos se agregan en edición.
+- **Pace:** ~135 a 150 palabras por minuto. Usar `beats.py --wpm 140`.
+- **Formato:** vertical 9:16, 1080×1920, MP4 H.264 con AAC, subtítulos quemados palabra por palabra. Una idea por video. Descubrimiento: 45 s. Remarketing: 25 a 30 s.
+- **Words I actually use:** virtual, cien por ciento virtual, acompañamiento docente, clases en vivo, aprende a…, empieza desde cero, apoyar (cartera, tesorería, nómina, documentación), ruta, desde las bases, práctica aplicada, Campus Virtual, CloudLabs, IED English Campus, inteligencia artificial aplicada, siguiente paso, jerarquía, le contamos, escríbanos por WhatsApp, toque el botón, próxima fecha de inicio.
+- **Words I would never say out loud:** "estudie cuando quiera" (en Colegio y técnicos hay sesiones en vivo), "garantizado", "empleo asegurado", "admisión asegurada", "ingresos", "título rápido"; "stop scrolling", "hola chicos".
 - **Do I swear:** no
 - **Emoji in captions:** sí, uno por párrafo al inicio de la frase (📱 💬 💰 📊 🎨 👁️ ✅ ▶️). En el guion hablado, ninguno.
-- **Face on camera:** siempre (avatar de HeyGen, el mismo avatar y voz del video de descubrimiento del programa; no cambiarlo para corregir retención)
-- **Voiceover or to-camera:** a cámara (avatar HeyGen). Texto para HeyGen = solo texto hablado; rótulos, botón, logo y sonidos se agregan en edición.
-- **Pace:** ~135 a 150 palabras por minuto (estimado de los guiones: 58 palabras en 26 s, 65 en 27 s, 66 en 27 s). Usar `beats.py --wpm 140`.
-- **Formato:** vertical 9:16, 1080×1920, MP4 H.264 con AAC, subtítulos quemados palabra por palabra. Una idea por video, cierre antes del último segundo. Guion largo 25 a 30 s.
 
-## Estructura de un guion de remarketing (se repite en los 6)
+## Estructura de un guion (la que se usa siempre)
 
-1. **Gancho en una pregunta al problema del público** (el mismo del video de descubrimiento), a cámara desde 0 s. Ej.: "¿Publica en redes y los mensajes no se vuelven ventas? Esto es para usted."
-2. **Qué aprende**: "En el Técnico Laboral en [programa] aprende a [tres verbos concretos]."
-3. **Para quién y modalidad**: "Sirve si está empezando o si ya trabaja con…: cien por ciento virtual." (o "Es virtual y con acompañamiento docente.")
-4. **Cierre con botón de WhatsApp**: "Toque el botón y escríbanos por WhatsApp: le contamos costos, horarios, metodología y próxima fecha de inicio."
+Se entrega **una sola versión**: el texto exacto que se dice, sin alternativas.
 
-Idea central por programa: ADM = del problema de vender sin caja al programa que enseña a resolverlo. Programación = no empieza por las fórmulas, arranca desde cero. Marketing = estar en redes no es vender: atraer, responder y cerrar. Datos = los datos ordenados son la base de las decisiones y de la IA. Diseño = de piezas cargadas a piezas que se entienden, y con portafolio. Colegio = colegio virtual no significa estudiar sin guía.
+1. **Dolor específico** (gancho, 0 a 5 s): una pregunta concreta al problema del público, a cámara.
+2. **Explicación útil** (5 a 20 s): por qué pasa, dicho en una frase simple. Que se aprenda algo aunque no compre.
+3. **Habilidad que hace falta** (20 a 35 s): la competencia que resuelve el problema, en pasos cortos (máximo tres elementos).
+4. **Programa que la enseña** (35 a 45 s): nombre completo del servicio o técnico, con una línea de modalidad. Sin llamado a matrícula en descubrimiento.
+5. **Cierre solo en remarketing:** "Toque el botón y escríbanos por WhatsApp: le contamos costos, horarios, metodología y próxima fecha de inicio."
+
+Reglas de forma: frases cortas, una idea por frase y sin tecnicismos sin explicar. Sin guiones largos (ig-human).
+
+## Mis guiones (referencia de voz, texto hablado)
+
+Descubrimiento, 45 s (documento del 20 de octubre de 2026 y guion del Colegio Virtual):
+
+- **Administración (cartera y caja):** "¿Su negocio vende, pero usted no sabe cuánto dinero puede usar hoy? Sucede cuando las ventas están en un lado, los gastos en otro y los cobros pendientes nadie los revisa a tiempo. Para entender una operación, primero hay que distinguir ventas, cartera, gastos y tesorería: lo facturado, lo pendiente, lo que sale y lo disponible. Estas son competencias que se aplican al apoyar cartera, tesorería, nómina y documentación de una empresa o emprendimiento. El Técnico Laboral en Administración, Contabilidad y Finanzas desarrolla esta ruta con formación virtual, clases en vivo, práctica aplicada, IA e inglés."
+- **Programación (matemáticas):** "¿Cree que necesita ser excelente en matemáticas para empezar a programar? Le explicaron mal el primer paso. Muchas personas no empiezan porque ven código y creen que todo se trata de fórmulas complejas. Programar comienza por resolver un problema: una reserva duplicada, un pedido perdido o una tarea repetitiva. Primero entiende qué falla, define las reglas y diseña una solución. Tanto si quiere iniciar en tecnología como si busca cambiar de área, el Técnico Laboral en Programación y Desarrollo de Software enseña esta ruta desde las bases."
+- **Marketing (mensajes que se enfrían):** "¿Cuántos mensajes se enfrían mientras una marca sigue publicando todos los días? El problema no siempre es el precio: muchas veces la respuesta llega tarde o nadie tiene claro cuál es el siguiente paso. Una ruta digital conecta tres cosas: atraer atención con contenido útil, conversar con claridad y hacer seguimiento según lo que la persona necesita. Estas habilidades sirven para apoyar redes sociales, contenido, ventas y la presencia digital de una marca o emprendimiento. El Técnico Laboral en Marketing Digital, Ventas y Redes Sociales desarrolla esta base con formación virtual, clases en vivo, práctica aplicada, IA e inglés."
+- **Datos (archivos duplicados):** "¿Cuál de estos archivos tiene la información correcta? Si no lo sabe, su equipo tiene un problema. Esto ocurre cuando la información se reparte entre hojas de cálculo, correos, WhatsApp y archivos que varias personas modifican. Gestionar datos significa definir una fuente actual, controlar quién puede acceder, evitar duplicados y consultar la información sin cambiarla por error. Tanto si quiere iniciar una ruta tecnológica como si ya trabaja con reportes y archivos, el Técnico Laboral en Gestión de Datos y Bases de Datos profundiza estas competencias."
+- **Diseño (jerarquía):** "¿Su diseño tiene muchos elementos, pero nadie entiende qué debe mirar primero? Eso pasa cuando título, foto, colores, precios y llamados a la acción compiten al mismo tiempo. Diseñar no es llenar espacios: es decidir qué se ve primero, qué se entiende después y qué debe recordarse. Por eso se trabajan jerarquía, color, tipografía, contenido digital y piezas para marcas, campañas y portafolio. El Técnico Laboral en Diseño Gráfico, Contenido Digital y Publicidad ayuda a llevar la creatividad a piezas visuales y contenido aplicado."
+- **Colegio Virtual:** "¿Su hijo necesita una educación que se adapte a su ritmo y a la realidad de su familia? Un colegio virtual no debería significar que su hijo estudie sin guía. Necesita docentes presentes, clases en vivo y una ruta clara para avanzar. En el Instituto Educativo Digital encuentra clases en vivo, Campus Virtual, CloudLabs para aprender haciendo, English Campus e Inteligencia Artificial aplicada. Cuando la educación se adapta a la vida de su familia, su hijo puede avanzar con acompañamiento. Conozca el modelo del Instituto Educativo Digital."
+
+Remarketing, 25 a 30 s (ejemplos): "¿Sus ventas se mueven, pero usted no tiene claro qué pasa con la cartera, los gastos y la caja? En el Técnico Laboral en Administración, Contabilidad y Finanzas aprende a apoyar procesos de cartera, tesorería, nómina y documentación. Es virtual y con acompañamiento docente. Escríbanos por WhatsApp y le contamos costo, horarios, metodología y próxima fecha de inicio."
+
+Leyenda (ejemplo): "🎨 Si una persona necesita leer todo un diseño para entender qué ofrece, la pieza ya perdió atención. Diseñar no es llenar un espacio: es decidir qué debe verse primero, qué debe entenderse después y qué idea debe permanecer. 👁️ Vea cómo la jerarquía visual transforma la forma de comunicar una idea."
 
 ## My positions
 
 1. El problema casi nunca es la publicación: es lo que pasa después (responder tarde, no preguntar bien, no saber el siguiente paso).
 2. Vender no es tener dinero disponible: sin información ordenada no se entiende la operación.
 3. No necesita ser experto ni dominar matemáticas para empezar a programar: el programa arranca desde cero.
-4. La inteligencia artificial solo es tan buena como los datos que recibe.
+4. Los datos duplicados o dispersos se resuelven con una fuente confiable, accesos y orden.
 5. Un colegio virtual no debería significar estudiar sin guía: docentes presentes, clases en vivo y seguimiento.
 6. Diseñar es decidir qué se ve primero, no llenar el espacio.
+7. Validar el bachillerato es un proceso oficial ante el ICFES: el instituto prepara, no entrega el diploma. Nunca es tarde para terminar lo que empezó.
 
 ## Off limits
 
 - **Topics I do not post about:** por confirmar
 - **Clients, numbers or names I cannot say publicly:** no usar cifras, testimonios ni datos que no estén confirmados.
-- **Claims I am not allowed to make:** no prometer empleo, ingresos, ventas garantizadas ni admisión. No decir "estudie cuando quiera" si hay sesiones en vivo obligatorias. No mencionar el certificado. No mostrar tarifa, fecha de inicio, horarios ni códigos en pantalla. Decir siempre que es virtual. Cuidado con "ha cambiado la vida de miles de padres" (reel de 2025): no repetir sin confirmar.
+- **Claims I am not allowed to make:** no prometer empleo, ascenso, ingresos, ventas, contratación ni admisión. No equiparar un técnico laboral con una carrera universitaria ("no conduce a título profesional"). No decir "estudie cuando quiera" en Colegio ni en técnicos. No mencionar el certificado en video: se explica cuando la persona escribe. No mostrar tarifa, descuentos, fecha de inicio, horarios ni códigos en pantalla. Decir siempre que es virtual. No prometer que desaparecerán estrés, bullying ni dificultades académicas (Colegio). No decir que el instituto "da el título de bachiller" en la validación: lo da el ICFES. No repetir "ha cambiado la vida de miles de padres" sin confirmarlo.
+- **Cargos de referencia** de los brochures: se pueden mencionar en la base de conocimiento, nunca como promesa. En guion se habla de "apoyar" tareas.
+- **Cifra de vacantes** del brochure de Administración (+6.000, elempleo.com, 18 de agosto de 2026): solo con fuente y fecha, no en guiones.
 
 ## Proof I can use
 
-Solo lo que aparece en los guiones, y nada más:
+Solo lo que aparece en las fuentes, y nada más:
 
-- Es virtual (cien por ciento virtual) y con acompañamiento docente.
-- Incluye: clases en vivo, English Campus, inteligencia artificial aplicada (más Campus Virtual y CloudLabs en Colegio Virtual).
-- Programación: empieza desde cero, no requiere ser experto.
-- Diseño: se arma un portafolio.
+- Es virtual (cien por ciento virtual), con clases en vivo y acompañamiento docente.
+- Calidad certificada ISO 9001 e ISO 21001.
+- Incluye IED English Campus (WATCH, LEARN, SPEAK, CONVERSE) e inteligencia artificial aplicada.
+- Programación: empieza desde cero. Diseño: se arma un portafolio. Todos los técnicos: práctica aplicada en cada módulo (talleres, casos, proyectos, simulaciones).
+- Colegio Virtual: Campus Virtual, CloudLabs (laboratorios virtuales en ciencias y matemáticas), opción de doble titulación en media.
 - Sin cifras de resultados ni testimonios: pídelos antes de usarlos.
 
 ## The ask
 
 - **My keyword CTA, if I use one:** no usa palabra clave. El CTA es **el botón de WhatsApp**: "Toque el botón y escríbanos por WhatsApp".
-- **What the keyword sends them:** al Bot prospectador de WhatsApp; luego Admisiones con costos, horarios, metodología y fecha de inicio.
-- **Where my link goes:** WhatsApp (botón de la pauta). En reels orgánicos, antes: "el video explicativo en nuestra Bio" (por confirmar si sigue vigente).
+- **What the button sends them:** al Bot prospectador de WhatsApp; luego Admisiones con costos, horarios, metodología y fecha de inicio.
+- **WhatsApp:** (+57) 304 623 7996 (de los brochures). Correo: contactenos@iedigital.edu.co.
+- **Videos de descubrimiento:** no piden matrícula. Objetivo: retención y audiencia de remarketing.
+- **Where my link goes (orgánico):** "el video explicativo en nuestra Bio" (por confirmar si sigue vigente).
 - **Público de remarketing:** solo quienes vieron el 75% o más del video de descubrimiento del mismo programa, sin ampliación de Meta y excluyendo contactos del CRM.
+
+---
+
+# Base de conocimiento por servicio
+
+Uso: responder con precisión en comentarios, DMs y respuestas. **Precios, descuentos y horarios no van en video ni en pantalla**; aquí están para Admisiones y respuestas por mensaje.
+
+## 1. Colegio Virtual (FAQ A-MV-16, vigencia 05/01/2026)
+
+- **Respaldo:** aprobado por Resolución 5370 de 2018 (y 1086 de 2019) de la Secretaría de Educación del Meta. Título de bachiller académico, diploma y acta de grado. Verificable en SINEB. ISO 9001 e ISO 21001. Código DANE 350226800027.
+- **Niveles:** primaria (1.º a 5.º), secundaria (6.º a 9.º) y media (10.º y 11.º). No ofrece preescolar. Edad mínima para 1.º: 6 años cumplidos y certificado de transición aprobado.
+- **Ciclos (CLEI):** desde 13 años; dos grados en un año.
+- **Menores de 13 años:** por Ley 115 de 1994 deben estar en colegio presencial. IEDigital prepara a quienes estudian en casa y, con instituciones aliadas, hace la validación oficial (Decreto 2832 de 2005).
+- **Metodología:** modelo por competencias (saber, hacer, ser). Campus Virtual disponible 24/7, pero con **encuentros virtuales diarios obligatorios**: al menos 2 por día, 10 horas de clases en vivo semanales. Primaria de lunes a viernes de 8 a 10 a. m.; bachillerato de 4 a 6 p. m. Dedicación: al menos 2 horas diarias en plataforma y 2 en encuentros. Circular de programación cada viernes.
+- **Evaluación por periodo:** trabajo autónomo 40%, participación y asistencia 40% (foros 50%, encuentros 40%, asistencia 10%), evaluación 20%. Entregas semanales en plataforma: sobre 5.0 hasta 8 días después de cerrada la lección; sobre 3.0 hasta 15 días; después, 1.0. Inasistencia sin excusa ni trabajo: 1.0 en participación y asistencia. Con justificación, se recupera viendo la grabación y enviando la actividad al docente (soporte a coordinadoracademico@iedigital.edu.co).
+- **Asignaturas:** 1.º a 9.º, 10 asignaturas. 10.º y 11.º, 14 asignaturas (incluye cálculo, trigonometría, física, química, filosofía, emprendimiento).
+- **Diferenciales:** comunicación continua con familias, contenidos propios, CloudLabs, IA aplicada, IED English Campus, competencias digitales, doble titulación en media (revisada según grado, edad y carga académica), estudio desde cualquier lugar de Colombia o desde el exterior.
+- **Saber 11:** el instituto registra a los estudiantes para presentar la Prueba Saber 11 y ofrece un curso virtual extracurricular de preparación (con costo aparte). Reporta nivel muy superior en pruebas de estado.
+- **Inclusión:** evaluación técnica y pedagógica de barreras y ajustes razonables (enfoque DUA) durante la admisión; no se promete admisión.
+- **Matrícula, documentos (a admisiones@iedigital.edu.co en PDF):** fotografía a color fondo blanco; documento de identidad del estudiante y del acudiente; del deudor si es otra persona; afiliación a EPS o régimen subsidiado; certificados de cada grado aprobado; paz y salvo del colegio anterior; recibo de servicio público. Luego, **examen diagnóstico** (no es de ingreso).
+- **Sin certificación de grados:** menores de 18 años deben pedir validación de estudios en la Secretaría de Educación de su municipio (Decreto 2832 de 2005). Si estudiaron en el exterior: convalidación ante el MEN.
+- **Costos (no en video):** matrícula e inscripción $0; solo pensión. Tarifa anual de pensión 2026: $3.325.000. Descuentos solo en pago directo: 5% de contado, 3% en dos cuotas. Tres cuotas o más: crédito con Finky (www.finky.la, WhatsApp +57 3203080644), sin descuento. Otros cobros: constancias, duplicado de diploma, derechos de grado (5.º, 9.º y 11.º), supletorios, curso Saber 11 e inscripción al examen (ICFES). Pago por PSE desde Q10 (iedigital.q10.com, Estado de Cuenta) o efectivo en corresponsales Bancolombia.
+- **Corrección:** el FAQ original dice "Prueba Saber 10" en dos respuestas (6.4 y 6.5). Es **Saber 11**. Corregir también en el documento fuente.
+
+## 2. Técnicos Laborales ETDH (FAQ A-MV-18 y brochures del 15/12/2026)
+
+- **Respaldo:** programas aprobados por Resolución 1887 de 2025 y registrados en el SIET; licencia de funcionamiento Resolución 1086 de 2019, Secretaría de Educación del Meta. "El programa ofrecido no conduce a la obtención de título profesional." Certificado de Técnico Laboral por Competencias con validez en Educación para el Trabajo y el Desarrollo Humano (se explica por mensaje, no en video).
+- **Estructura:** 5 módulos de 2 meses (10 meses, 1.008 horas) + 1 semestre opcional de prácticas (complementario, solo si el estudiante lo solicita y hay condiciones). Modalidad a distancia con estrategia virtual.
+- **Metodología:** clases en vivo (4 horas semanales), trabajo en plataforma y componente práctico aplicado dentro de cada módulo (talleres, casos, proyectos, simulaciones, evidencias). No exige práctica empresarial externa. Dedicación sugerida: 3 a 4 horas diarias.
+- **Apoyo:** inducción, tutorías, seguimiento en plataforma, evaluación con retroalimentación, soporte académico, técnico y operativo.
+- **Requisitos:** desde 16 años con básica secundaria (9.º) o media aprobada. No exige experiencia previa. Documentos a admisiones@iedigital.edu.co en PDF: documento de identidad del estudiante (y del deudor si es otra persona), diploma de básica secundaria o media, fotografía fondo blanco; extranjeros: título convalidado y cédula de extranjería o PPT. Luego Admisiones envía instrucciones de pago y, al pagar, las credenciales de la plataforma.
+- **Incluye en todos:** IED English Campus, formación transversal en IA, competencias digitales, doble titulación para estudiantes de media del Colegio Virtual.
+- **Costos (no en video):** $3.325.200 por los dos semestres (2 × $1.662.600), sin el semestre de prácticas, valores para matrículas 2027. De contado: $3.158.940 (5%). Dos cuotas: 2 × $1.612.722 = $3.225.444 (3%). Tres o más: Finky. Pago por PSE desde Q10 o efectivo en corresponsales Bancolombia.
+- **Horario por confirmar:** los pies de página de los cinco brochures dicen "jornada fin de semana", y el cuerpo dice acompañamiento "de lunes a viernes". Hasta que se aclare, no se dicen días ni horas de clase en piezas públicas.
+
+### Programas
+
+| Programa | Titulación | Registro SIET | Registro programa |
+|---|---|---|---|
+| Administración, Contabilidad y Finanzas | Auxiliar administrativo, contable y financiero | 066492 | 1887-1 |
+| Programación y Desarrollo de Software | Auxiliar en desarrollo de software | 066494 | 1887-3 |
+| Marketing Digital, Ventas y Redes Sociales | Auxiliar en marketing digital y ventas | 066496 | 1887-5 |
+| Gestión de Datos y Bases de Datos | Operación y manejo de base de datos | 066497 | 1887-7 |
+| Diseño Gráfico, Contenido Digital y Publicidad | Auxiliar en diseño gráfico digital | 066499 | 1887-9 |
+
+(El pie del brochure de Bases de Datos dice 1887-1 por error: el correcto es 1887-7. Corregir el brochure.)
+
+- **Administración, Contabilidad y Finanzas.** Habilidades: apoyar cartera, tesorería y flujo de caja; costos; nómina y prestaciones; información tributaria; archivo y documentos. Módulos: (1) Contabilidad I, fundamentos de administración, B-Learning; (2) Informática básica, Contabilidad II, técnicas de archivo; (3) Contabilidad de costos y tributaria, ética, elaboración de documentos; (4) Gestión de cartera y tesorería, inglés básico; (5) Nómina y legislación laboral, inglés para la tecnología, emprendimiento. Cargos de referencia: auxiliar administrativo, contable, de cartera y tesorería, asistente administrativo financiero.
+- **Programación y Desarrollo de Software.** Empieza desde cero. Habilidades: lógica, requisitos y análisis, diseño, desarrollo, pruebas, aplicaciones web y móviles. Módulos: (1) requisitos, análisis previo, B-Learning; (2) diseño y desarrollo de software, ética; (3) implementación, informática básica; (4) pruebas de software, inglés básico, emprendimiento; (5) diseño de aplicaciones móviles, inglés para la tecnología. Cargos de referencia: auxiliar en desarrollo, programación, pruebas, aplicaciones web y móviles, soporte.
+- **Marketing Digital, Ventas y Redes Sociales.** Habilidades: estrategia digital, redes sociales, contenido, técnicas de venta y negociación, atención y seguimiento, análisis de métricas. Módulos: (1) clientes I, ventas, B-Learning; (2) clientes II, marketing digital I, ética; (3) estrategias de mercado, técnicas de ventas y negociación, emprendimiento; (4) marketing digital II, inglés básico; (5) marketing digital III y IV, informática básica. Cargos de referencia: auxiliar de marketing digital, de ventas digitales, de redes sociales, asesor comercial digital, community manager junior.
+- **Gestión de Datos y Bases de Datos.** Habilidades: organizar y administrar bases de datos, consultar y actualizar, seguridad de la información, planes de contingencia, reportes e indicadores. Módulos: (1) configurar sistemas informáticos y sistema gestor, B-Learning; (2) administrar y gestionar bases de datos, emprendimiento; (3) planes de contingencia, seguridad de la información, ética; (4) gestión de información, elaboración de documentos, inglés básico; (5) informática básica, inglés para tecnología. Cargos de referencia: auxiliar de bases de datos, de soporte de datos, de gestión de información, de reportes, analista de datos junior.
+- **Diseño Gráfico, Contenido Digital y Publicidad.** Habilidades: composición, color, tipografía, diagramación, contenido para redes, edición y animación, piezas publicitarias, portafolio. Módulos: (1) diseño asistido por computador I, diagramación I, B-Learning; (2) diseño asistido II, diagramación II, emprendimiento; (3) edición, campañas publicitarias I, ética; (4) animación digital, inglés básico; (5) campañas publicitarias II, portafolio, informática básica. Cargos de referencia: auxiliar de diseño gráfico, diseñador gráfico junior, diagramador junior, creador de contenido visual, auxiliar de producción publicitaria.
+
+## 3. Curso de preparación para la validación del bachillerato (FAQ A-MV-05, vigencia 01/08/2025; buyer persona de junio de 2026)
+
+- **Qué es:** curso 100% virtual de preparación. **El examen de validación lo presenta el estudiante directamente ante el ICFES** y el ICFES entrega el diploma de bachiller, el acta de grado y los resultados de Saber 11 si aprueba. IEDigital no entrega el título.
+- **Para quién:** mayores de 18 años sin certificación de grados cursados y aprobados.
+- **Asignaturas:** lectura crítica, matemáticas, ciencias naturales, sociales y ciudadanas, e inglés, repasando de sexto a undécimo.
+- **Metodología:** simulacros tipo ICFES para detectar vacíos, talleres para cubrirlos y acompañamiento. Estudio desde casa, a su propio ritmo (es el único servicio donde se puede decir "a su ritmo").
+- **El examen:** presencial, nacional, dos veces al año, un domingo, 9 horas. Se aprueba con 30 puntos sobre 60. Resultados entre dos y tres meses después.
+- **Matrícula:** solo fotocopia de la cédula.
+- **Costo (no en video):** $480.000 con acceso a los 4 niveles, valor definido para 2027. Pago por PSE desde Q10 o efectivo en corresponsales Bancolombia (no en sucursal).
+- **Objeciones y respuestas:** "¿Eso es legal?" → el ICFES es quien valida y entrega el diploma. "¿Y si no paso?" → simulacros, talleres y acompañamiento; sin prometer aprobación. "No tengo tiempo" → estudia desde casa. "Hace años no estudio" → diagnóstico por simulacros. Tono sin juicio ni vergüenza.
+- **Proceso de continuidad:** quien valida puede después matricularse en un técnico laboral (requiere básica secundaria o media aprobada).
