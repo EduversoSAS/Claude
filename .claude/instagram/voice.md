@@ -37,6 +37,7 @@ ninguna fuente: no se inventa, se pregunta.
 - **Words I actually use:** virtual, cien por ciento virtual, acompañamiento docente, clases en vivo, aprende a…, empieza desde cero, apoyar (cartera, tesorería, nómina, documentación), ruta, desde las bases, práctica aplicada, Campus Virtual, CloudLabs, IED English Campus, inteligencia artificial aplicada, siguiente paso, jerarquía, le contamos, escríbanos por WhatsApp, toque el botón, próxima fecha de inicio.
 - **Words I would never say out loud:** "estudie cuando quiera" (en Colegio y técnicos hay sesiones en vivo), "garantizado", "empleo asegurado", "admisión asegurada", "ingresos", "título rápido"; "stop scrolling", "hola chicos".
 - **Do I swear:** no
+- **Cifras en texto escrito:** "100%" con número en captions y en pantalla (se ve mejor). En el guion hablado se sigue diciendo "cien por ciento".
 - **Emoji in captions:** sí, uno por párrafo al inicio de la frase (📱 💬 💰 📊 🎨 👁️ ✅ ▶️). En el guion hablado, ninguno.
 
 ## Estructura de un guion (la que se usa siempre)
