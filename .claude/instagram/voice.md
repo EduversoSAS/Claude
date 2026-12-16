@@ -102,7 +102,7 @@ Solo lo que aparece en las fuentes, y nada más:
 
 - **My keyword CTA, if I use one:** no usa palabra clave. El CTA es **el botón de WhatsApp**: "Toque el botón y escríbanos por WhatsApp".
 - **What the button sends them:** al Bot prospectador de WhatsApp; luego Admisiones con costos, horarios, metodología y fecha de inicio.
-- **WhatsApp:** (+57) 304 623 7996 (de los brochures). Correo: contactenos@iedigital.edu.co.
+- **WhatsApp:** (+57) 304 623 7996 (de los brochures). En reels orgánicos el cierre en pantalla es: eslogan, y después el número de WhatsApp (decidido el 16/12/2026). Correo: contactenos@iedigital.edu.co.
 - **Videos de descubrimiento:** no piden matrícula. Objetivo: retención y audiencia de remarketing.
 - **Bio recomendada (por aplicar en Instagram):** incluir la validación del bachillerato, por ejemplo: "Colegio Virtual, técnicos laborales y curso de preparación para validar el bachillerato. Institución aprobada por la Secretaría de Educación del Meta." Es una propuesta; la edita usted en la app.
 - **Link en la Bio:** el sitio web iedigital.edu.co (confirmado). En orgánico se dice "el enlace en nuestra Bio" y lleva al sitio, no a un video explicativo.
