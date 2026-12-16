@@ -165,8 +165,8 @@ Uso: responder con precisión en comentarios, DMs y respuestas. **Precios, descu
 - **Qué es:** curso 100% virtual de preparación. **El examen de validación lo presenta el estudiante directamente ante el ICFES** y el ICFES entrega el diploma de bachiller, el acta de grado y los resultados de Saber 11 si aprueba. IEDigital no entrega el título.
 - **Para quién:** mayores de 18 años sin certificación de grados cursados y aprobados.
 - **Asignaturas:** lectura crítica, matemáticas, ciencias naturales, sociales y ciudadanas, e inglés, repasando de sexto a undécimo.
-- **Metodología:** simulacros tipo ICFES para detectar vacíos, talleres para cubrirlos y acompañamiento. Estudio desde casa, a su propio ritmo (es el único servicio donde se puede decir "a su ritmo").
-- **El examen:** presencial, nacional, dos veces al año, un domingo, 9 horas. Se aprueba con 30 puntos sobre 60. Resultados entre dos y tres meses después.
+- **Metodología:** simulacros tipo ICFES para detectar vacíos, talleres para cubrirlos, **clases en vivo de refuerzo durante el curso** (confirmado por la institución el 16/12/2026; el FAQ A-MV-05 no las menciona, actualizar el FAQ) y acompañamiento. Estudio desde casa, a su propio ritmo (es el único servicio donde se puede decir "a su ritmo").
+- **El examen** (la duración de 9 horas no se usa en piezas: no es relevante para el público): presencial, nacional, dos veces al año, un domingo, 9 horas. Se aprueba con 30 puntos sobre 60. Resultados entre dos y tres meses después.
 - **Matrícula:** solo fotocopia de la cédula.
 - **Costo (no en video):** $480.000 con acceso a los 4 niveles, valor definido para 2027. Pago por PSE desde Q10 o efectivo en corresponsales Bancolombia (no en sucursal).
 - **Objeciones y respuestas:** "¿Eso es legal?" → el ICFES es quien valida y entrega el diploma. "¿Y si no paso?" → simulacros, talleres y acompañamiento; sin prometer aprobación. "No tengo tiempo" → estudia desde casa. "Hace años no estudio" → diagnóstico por simulacros. Tono sin juicio ni vergüenza.
