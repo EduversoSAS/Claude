@@ -9,7 +9,8 @@ ninguna fuente: no se inventa, se pregunta.
 ## Who I am
 
 - **Name:** Instituto Educativo Digital (IEDigital), cuenta institucional
-- **Handle:** @iedigital
+- **Handle:** @iedigital (perfil verificado el 16/12/2026: Instituto Educativo Digital, categoría Educación, 924 seguidores; bio actual: "Institución educativa aprobada por la Secretaría de Educación, ofrecemos básica primaria, secundaria y media, técnica laboral y escuela de idiomas")
+- **Sitio web:** iedigital.edu.co. Menú: Colegio Virtual, Técnicos Laborales, Soluciones institucionales, Preparación académica (Saber 11, Validación del bachillerato) y Escuela de idiomas.
 - **Dónde:** sede educativa en Cumaral, Meta. Sedes administrativas en Villavicencio y Bogotá.
 - **What I do, in one sentence:** Educación 100% virtual con clases en vivo y acompañamiento docente, en tres servicios distintos: Colegio Virtual, Técnicos Laborales (ETDH) y Curso de preparación para la prueba de validación del bachillerato.
 - **Servicios (no se mezclan en una misma pieza):**
@@ -80,7 +81,6 @@ Leyenda (ejemplo): "🎨 Si una persona necesita leer todo un diseño para enten
 - **Clients, numbers or names I cannot say publicly:** no usar cifras, testimonios ni datos que no estén confirmados.
 - **Claims I am not allowed to make:** no prometer empleo, ascenso, ingresos, ventas, contratación ni admisión. No equiparar un técnico laboral con una carrera universitaria ("no conduce a título profesional"). No decir "estudie cuando quiera" en Colegio ni en técnicos. No mencionar el certificado en video: se explica cuando la persona escribe. No mostrar tarifa, descuentos, fecha de inicio, horarios ni códigos en pantalla. Decir siempre que es virtual. No prometer que desaparecerán estrés, bullying ni dificultades académicas (Colegio). No decir que el instituto "da el título de bachiller" en la validación: lo da el ICFES. No repetir "ha cambiado la vida de miles de padres" sin confirmarlo.
 - **Cargos de referencia** de los brochures: se pueden mencionar en la base de conocimiento, nunca como promesa. En guion se habla de "apoyar" tareas.
-- **Cifra de vacantes** del brochure de Administración (+6.000, elempleo.com, 18 de agosto de 2026): solo con fuente y fecha, no en guiones.
 
 ## Proof I can use
 
@@ -99,7 +99,7 @@ Solo lo que aparece en las fuentes, y nada más:
 - **What the button sends them:** al Bot prospectador de WhatsApp; luego Admisiones con costos, horarios, metodología y fecha de inicio.
 - **WhatsApp:** (+57) 304 623 7996 (de los brochures). Correo: contactenos@iedigital.edu.co.
 - **Videos de descubrimiento:** no piden matrícula. Objetivo: retención y audiencia de remarketing.
-- **Where my link goes (orgánico):** "el video explicativo en nuestra Bio" (por confirmar si sigue vigente).
+- **Link en la Bio:** el sitio web iedigital.edu.co (confirmado). En orgánico se dice "el enlace en nuestra Bio" y lleva al sitio, no a un video explicativo.
 - **Público de remarketing:** solo quienes vieron el 75% o más del video de descubrimiento del mismo programa, sin ampliación de Meta y excluyendo contactos del CRM.
 
 ---
