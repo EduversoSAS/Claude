@@ -134,7 +134,7 @@ Uso: responder con precisión en comentarios, DMs y respuestas. **Precios, descu
 - **Requisitos:** desde 16 años con básica secundaria (9.º) o media aprobada. No exige experiencia previa. Documentos a admisiones@iedigital.edu.co en PDF: documento de identidad del estudiante (y del deudor si es otra persona), diploma de básica secundaria o media, fotografía fondo blanco; extranjeros: título convalidado y cédula de extranjería o PPT. Luego Admisiones envía instrucciones de pago y, al pagar, las credenciales de la plataforma.
 - **Incluye en todos:** IED English Campus, formación transversal en IA, competencias digitales, doble titulación para estudiantes de media del Colegio Virtual.
 - **Costos (no en video):** $3.325.200 por los dos semestres (2 × $1.662.600), sin el semestre de prácticas, valores para matrículas 2027. De contado: $3.158.940 (5%). Dos cuotas: 2 × $1.612.722 = $3.225.444 (3%). Tres o más: Finky. Pago por PSE desde Q10 o efectivo en corresponsales Bancolombia.
-- **Horario por confirmar:** los pies de página de los cinco brochures dicen "jornada fin de semana", y el cuerpo dice acompañamiento "de lunes a viernes". Hasta que se aclare, no se dicen días ni horas de clase en piezas públicas.
+- **Jornada:** de lunes a viernes (confirmado por la institución). "Jornada fin de semana" en el pie de los cinco brochures es un error por corregir. Las horas de clase las informa el equipo académico por módulo: no se dicen en piezas públicas.
 
 ### Programas
 
