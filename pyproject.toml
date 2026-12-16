@@ -1,0 +1,25 @@
+[project]
+name = "web-answer"
+version = "0.1.0"
+description = "Web-grounded answers with the Perplexity Agent API"
+requires-python = ">=3.9"
+dependencies = ["perplexityai>=0.51"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+web-answer = "web_answer.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
