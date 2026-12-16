@@ -183,3 +183,23 @@ Uso: responder con precisión en comentarios, DMs y respuestas. **Precios, descu
 - Guardados casi en cero en todas las piezas; compartidos 0 a 2.
 - Sin contenido de la validación del bachillerato en el feed.
 - Captions recientes (3 de diciembre) tutean y usan 10 o 11 hashtags: no siguen esta guía. Máximo 5 hashtags y "usted".
+
+---
+
+# Identidad visual (observada; el manual de imagen institucional oficial está por recibir)
+
+Esta sección sale de lo que se ve en el sitio web (iedigital.edu.co), los brochures del 15/12/2026 y el perfil de Instagram. Los códigos de color son aproximados, tomados de esas piezas. Cuando llegue el manual de imagen y los archivos de los videos de descubrimiento y remarketing, **el manual manda** y esta sección se corrige con él.
+
+- **Logo:** "ied" en minúsculas dentro de una forma de libro en colores, con "Instituto Educativo Digital" debajo. Ubicación en brochures: esquina superior izquierda, sobre la foto. Archivo del sitio: iedigital.edu.co/wp-content/webp-express/webp-images/uploads/2026/06/IED.png.webp. Texto alternativo oficial: "Instituto Educativo Digital". No se redibuja ni se recolorea.
+- **Eslogan:** "El Futuro lo decides tú, nosotros te formamos." (pie de los FAQ y de las publicaciones de Instagram). Aparece con "tú" porque es el eslogan institucional; en guiones hablados se sigue usando "usted" y el eslogan solo se cita tal cual, en pantalla o en la firma.
+- **Colores observados:**
+  - Verde azulado (teal) de brochures: #00808D. Franjas y fondos.
+  - Mostaza o naranja de las etiquetas ("Técnico laboral en"): ~#DD961C.
+  - Azul oscuro del sitio: #001658 (secundario) y #1B6386 (primario, botones). Azul petróleo de apoyo: #178192.
+  - Blanco #FFFFFF para fondos y textos sobre color. Los íconos de las historias destacadas del perfil son azul marino con naranja.
+- **Tipografía:** Poppins en los brochures (Bold, ExtraBold, Black para títulos; Medium para apoyo). El sitio web usa Raleway. Para video y Reels, Poppins.
+- **Estilo:** fotografías de personas reales sonriendo y en situación de estudio, títulos en blanco sobre franja teal, etiqueta mostaza arriba del título, íconos lineales dentro de botones redondeados, tres sellos de beneficios en la franja inferior. Tono visual profesional y cercano, sin saturar.
+- **Sellos y respaldo:** ISO 9001 e ISO 21001 (Bureau Veritas), Resolución 1887 de 2025 y 1086 de 2019, código SIET por programa (ver tabla de programas). En video, solo si el guion lo pide y sin tarifas, fechas ni códigos de pago.
+- **Marcas de contenido existentes:** "IEDigital Conecta" (webinars gratuitos, con la IA como tema), IED English Campus (WATCH, LEARN, SPEAK, CONVERSE).
+- **Reglas para video** (de sus guiones): persona hablando a cámara desde el segundo 0; textos, gráficos y sonidos solo complementan; 9:16, subtítulos palabra por palabra; nombre del programa visible desde los segundos 28 a 29; cierre de marca discreto, sin promesa laboral.
+- **Por confirmar con el manual:** versiones del logo (horizontal, vertical, sobre fondo oscuro), zona de protección, tamaño mínimo, paleta oficial con códigos exactos, tipografías oficiales, plantillas de video (cortinilla de entrada y de cierre) y uso del avatar de HeyGen.
