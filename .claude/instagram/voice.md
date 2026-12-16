@@ -186,20 +186,28 @@ Uso: responder con precisión en comentarios, DMs y respuestas. **Precios, descu
 
 ---
 
-# Identidad visual (observada; el manual de imagen institucional oficial está por recibir)
+# Identidad visual (manual M-GI-02 "Manual de imagen", Instituto Educativo Digital)
 
-Esta sección sale de lo que se ve en el sitio web (iedigital.edu.co), los brochures del 15/12/2026 y el perfil de Instagram. Los códigos de color son aproximados, tomados de esas piezas. Cuando llegue el manual de imagen y los archivos de los videos de descubrimiento y remarketing, **el manual manda** y esta sección se corrige con él.
+Fuente oficial: `.claude/instagram/brand/M-GI-02_Manual_de_Imagen_IEDigital.pdf`. Archivos de marca en `.claude/instagram/brand/`: logo horizontal azul y blanco, logo a color con texto blanco, isotipo a color, eslogan en aguamarina y en azul, y `logoiedigital.ai`. Si algo choca con los brochures o el sitio, **manda el manual**.
 
-- **Logo:** "ied" en minúsculas dentro de una forma de libro en colores, con "Instituto Educativo Digital" debajo. Ubicación en brochures: esquina superior izquierda, sobre la foto. Archivo del sitio: iedigital.edu.co/wp-content/webp-express/webp-images/uploads/2026/06/IED.png.webp. Texto alternativo oficial: "Instituto Educativo Digital". No se redibuja ni se recolorea.
-- **Eslogan:** "El Futuro lo decides tú, nosotros te formamos." (pie de los FAQ y de las publicaciones de Instagram). Aparece con "tú" porque es el eslogan institucional; en guiones hablados se sigue usando "usted" y el eslogan solo se cita tal cual, en pantalla o en la firma.
-- **Colores observados:**
-  - Verde azulado (teal) de brochures: #00808D. Franjas y fondos.
-  - Mostaza o naranja de las etiquetas ("Técnico laboral en"): ~#DD961C.
-  - Azul oscuro del sitio: #001658 (secundario) y #1B6386 (primario, botones). Azul petróleo de apoyo: #178192.
-  - Blanco #FFFFFF para fondos y textos sobre color. Los íconos de las historias destacadas del perfil son azul marino con naranja.
-- **Tipografía:** Poppins en los brochures (Bold, ExtraBold, Black para títulos; Medium para apoyo). El sitio web usa Raleway. Para video y Reels, Poppins.
-- **Estilo:** fotografías de personas reales sonriendo y en situación de estudio, títulos en blanco sobre franja teal, etiqueta mostaza arriba del título, íconos lineales dentro de botones redondeados, tres sellos de beneficios en la franja inferior. Tono visual profesional y cercano, sin saturar.
-- **Sellos y respaldo:** ISO 9001 e ISO 21001 (Bureau Veritas), Resolución 1887 de 2025 y 1086 de 2019, código SIET por programa (ver tabla de programas). En video, solo si el guion lo pide y sin tarifas, fechas ni códigos de pago.
-- **Marcas de contenido existentes:** "IEDigital Conecta" (webinars gratuitos, con la IA como tema), IED English Campus (WATCH, LEARN, SPEAK, CONVERSE).
-- **Reglas para video** (de sus guiones): persona hablando a cámara desde el segundo 0; textos, gráficos y sonidos solo complementan; 9:16, subtítulos palabra por palabra; nombre del programa visible desde los segundos 28 a 29; cierre de marca discreto, sin promesa laboral.
-- **Por confirmar con el manual:** versiones del logo (horizontal, vertical, sobre fondo oscuro), zona de protección, tamaño mínimo, paleta oficial con códigos exactos, tipografías oficiales, plantillas de video (cortinilla de entrada y de cierre) y uso del avatar de HeyGen.
+- **Logotipo:** "Instituto Educativo Digital" en Raleway, con espaciado amplio entre caracteres. **Isotipo:** monograma "ied" en minúsculas, blanco, dentro de dos libros abiertos (coral y azul marino) con un globo de diálogo aguamarina y globos pequeños en los cuatro colores. Transmite conectividad entre tecnología y educación.
+- **Versiones disponibles:** a color con texto azul (fondo claro), a color con texto blanco (fondo oscuro), horizontal azul, horizontal blanco, e isotipo solo.
+- **Colores institucionales (4):**
+  - Coral: RGB 202, 92, 73 (#CA5C49), CMYK 9, 83, 73, 0.
+  - Mostaza: RGB 221, 159, 35 (#DD9F23), CMYK 8, 46, 95, 0.
+  - Azul marino: RGB 27, 99, 134 (#1B6386), CMYK 97, 60, 38, 1. Pantone 662 C para una sola tinta.
+  - Aguamarina: RGB 23, 129, 146 (#178192), CMYK 96, 33, 44, 11.
+  - **Blanco:** obligatorio en toda aplicación; equilibra los azules.
+- **Colores complementarios:** solo uno por composición, para identificar un evento o resaltar un dato; no reemplazan a los institucionales; el área de color no debe pasar de ~20% del diseño.
+- **Tipografía:** **Raleway** (Google Fonts). Uso principal: títulos, con interletraje e interlineado comprimidos y **negrilla en la primera palabra o primera línea**. Los brochures usan Poppins; para Instagram se sigue el manual (Raleway).
+- **Eslogan (expresión textual):** "EL FUTURO LO DECIDES TÚ / NOSOTROS TE FORMAMOS", en mayúsculas, tipografía condensada, primera línea enmarcada en un recuadro, segunda debajo con letra más fina. Versiones: blanco sobre fondo oscuro, aguamarina y azul sobre fondo claro. Es una pieza gráfica: se cita tal cual, con "tú", y no se reescribe en usted ni se parte.
+- **Área de protección:** nada (texto, foto, gráfico) invade el espacio alrededor del logotipo. **Tamaños mínimos:** logotipo completo 8 mm impreso o 1080 px de ancho de composición en digital; isotipo 8 mm o 50 × 50 px. Isotipo menor de 13 mm: versión a una tinta. El isotipo sin texto se usa solo en tamaños muy pequeños, por ejemplo favicon o foto de perfil.
+- **Usos permitidos:** positivo y negativo, escala de grises y alto contraste, monotono azul (Pantone 662 C), sobre fondos de color complementario o fotografía en duotono. Foto de perfil o íconos: recuadro de esquinas redondeadas.
+- **Prohibido:** deformar o cambiar proporciones, descomponer o mover elementos, rotar o inclinar, cambiar colores o añadir adornos, **combinar isotipo y logotipo** (se usan por separado), y la versión a una sola tinta aguamarina sobre blanco o fondos claros.
+- **Sitio web:** paleta corporativa en botones, menús, fondos, banners e íconos; fotografías en duotono.
+- **Estilo visual de piezas (brochures y videos):** personas reales en situación de estudio o a cámara, títulos en blanco sobre franja de color, etiqueta mostaza sobre el título, íconos lineales en botones redondeados. Tono profesional y cercano.
+- **Sellos y respaldo:** ISO 9001 e ISO 21001, Resolución 1887 de 2025 y 1086 de 2019, código SIET por programa. En video, solo si el guion lo pide, sin tarifas, fechas ni códigos de pago.
+- **Marcas de contenido existentes:** "IEDigital Conecta" (webinars gratuitos sobre IA), IED English Campus (WATCH, LEARN, SPEAK, CONVERSE).
+- **Reglas de video** (de sus guiones): persona hablando a cámara desde el segundo 0; textos, gráficos y sonidos solo complementan; 9:16, subtítulos palabra por palabra; nombre del programa visible hacia el segundo 28; cierre de marca discreto, sin promesa laboral.
+- **Colores y logo en Reels:** textos en pantalla en blanco sobre franja de color institucional o sobre azul marino; mostaza solo como resalte; coral para el dato clave. Logo y eslogan solo al inicio de la franja de cierre, nunca encima de la zona de la barra de Instagram (fuera de y<230 y y>1440 en 1080×1920).
+- **Pendiente:** plantillas de video (cortinilla de entrada y de cierre) y uso del avatar de HeyGen.
