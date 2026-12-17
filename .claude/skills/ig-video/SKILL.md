@@ -50,7 +50,7 @@ bash ../tools/edit.sh <vocero.mp4> guion.txt tarjetas.txt "Nombre del servicio" 
 
 `edit.sh` hace, en orden: `make_spec.py` (mide el video, reparte los tiempos de cada palabra, crea `edit.json`), render con Remotion (zoom con origen en la línea de los ojos, subtítulos completos, logo, tarjeta inferior con el programa, cierre de 3 s con logo, eslogan en blanco y número de WhatsApp) y `sfx.py` (efectos sintetizados desde cero: pop, blip, whoosh solo en salidas, riser solo hacia el cierre, impact en el dato clave, chime de marca).
 
-- **Tiempos por palabra:** con `words.json` de Whisper son exactos. Sin él, se reparten según la voz detectada: sirve, pero **debe revisarse** el sincronismo en una imagen fija antes de entregar.
+- **Tiempos por palabra:** primero `python3 ../tools/words.py vocero.mp4 guion.txt words.json` (Whisper, ya instalado con `pip install openai-whisper`; descarga el modelo la primera vez) y páselo como último argumento. Con `words.json` son exactos. Sin él, se reparten según la voz detectada: sirve, pero **debe revisarse** el sincronismo en una imagen fija antes de entregar.
 - Antes de entregar, genere 3 imágenes fijas (`npx remotion still src/index.ts Edit salida.png --frame=N --browser-executable=/opt/pw-browsers/chromium`) y **míralas**: tarjetas fuera de la cara, textos legibles, subtítulos dentro del cuadro, cierre con eslogan y número.
 - La zona segura (nada en y<230 ni y>1440 en 1080×1920) aplica a lo que no sea el cierre; si algo choca con la interfaz de Instagram, súbalo con `layout.subTop`/`cardTop` en `edit.json`.
 
