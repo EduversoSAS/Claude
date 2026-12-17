@@ -75,6 +75,18 @@ type no smaller than 32px, because this is read on a phone at a third of its
 real size. If the project has a brand skill or a design system, use it and do
 not invent a palette.
 
+## Marca @iedigital (obligatorio, manda sobre cualquier estilo genérico de esta skill)
+
+Antes de diseñar, lea la sección "Identidad visual" de `~/.claude/instagram/voice.md` (manual M-GI-02) y use los
+archivos de `.claude/instagram/brand/`. Plantilla ya probada: `prueba/carrusel.html` (copie y cambie el texto).
+
+- **Logo:** una sola versión por diapositiva, arriba a la izquierda, ancho ~470 px, con margen de protección. Fondo azul marino: `logo-color-texto-blanco.webp`. Fondo blanco: `logo-horizontal-azul.png`. Nunca isotipo y logotipo juntos, ni deformar, recolorear o rotar, ni aguamarina de una tinta sobre blanco.
+- **Eslogan:** solo en la última diapositiva, tal cual ("EL FUTURO LO DECIDES TÚ / NOSOTROS TE FORMAMOS", con "tú"). Sobre azul marino use `logo-horizontal-blanco.png` (que es el eslogan en blanco); sobre blanco, `eslogan-azul.webp`.
+- **Colores:** coral #CA5C49 solo para el dato clave, mostaza #DD9F23 solo para la etiqueta, azul marino #1B6386 y aguamarina #178192 como base, y **blanco siempre presente** (alternar fondos azul y blanco).
+- **Tipografía:** Raleway; primera palabra del título en ExtraBold y el resto en Light; apoyo en Regular.
+- **Texto:** "usted", "100%" con número, sin tarifas, fechas de inicio ni "estudie cuando quiera". Cierre: "Escríbanos por WhatsApp" y el número (+57) 304 623 7996.
+- **Diapositiva 1:** nunca una portada genérica sin logo. Pie `@iedigital` en cada diapositiva.
+
 ## Output
 
 The slide-by-slide copy first, as a numbered list the user can read in ten
