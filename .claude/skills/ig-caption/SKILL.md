@@ -108,6 +108,7 @@ Antes de escribir, lea `~/.claude/instagram/voice.md` (voz, "Off limits", cifras
 - **Hashtags:** máximo 5 (tope de Instagram), específicos, en la última línea. Los captions antiguos traen 10 o 11: no repetir. Propuesta de marca: `#IEDigital` más los de tema (por ejemplo `#ValidaciónDelBachillerato`, `#ColegioVirtual`).
 - **Emojis:** pocos y funcionales; el linter marca más de 4 por cada 100 caracteres.
 - **Alt text** de cada imagen de carrusel o foto: escríbalo, en usted y sin inventar personas.
+- **Limitaciones del linter con español:** corta los hashtags en la primera letra con tilde (`#ValidaciónDelBachillerato` se lee como `#Validaci`) y no reconoce "Escríbanos por WhatsApp" como llamado a la acción (marca WARN "ONE ASK"). Esas dos alertas son falsas: verifíquelas a mano. Los hashtags con tilde sí funcionan en Instagram, pero prefiera versiones sin tilde para que el linter los valide (`#ValidacionBachillerato`).
 - **Ejecutar siempre** `caption.py` y después revisar a mano lo que el linter, calibrado para inglés, no ve: tuteo, promesas y cifras.
 
 ## The loop
