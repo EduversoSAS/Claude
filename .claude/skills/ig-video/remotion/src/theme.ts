@@ -32,8 +32,13 @@ export type Card = {
 
 export type Word = {t0: number; t1: number; w: string};
 
+export type Clip = {at: number; dur: number; src: string; from?: number};
+
 export type Spec = {
-  video: string;
+  video?: string;
+  clips?: Clip[]; // modo stock: clips de fondo (sin vocero)
+  audio?: string; // modo stock: voz en off
+  mode?: 'vocero' | 'stock';
   fps: number;
   width: number;
   height: number;
@@ -44,5 +49,5 @@ export type Spec = {
   cards: Card[];
   zooms: {at: number; dur: number; scale: number}[];
   closing: {dur: number; whatsapp?: string; slogan?: boolean};
-  layout?: {cardTop?: number; subTop?: number; eyeLine?: number};
+  layout?: {cardTop?: number; subTop?: number; eyeLine?: number; subSize?: number};
 };

@@ -1,7 +1,7 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {loadFont} from '@remotion/google-fonts/Raleway';
-import {C, Card, Spec, Word, easeIn, easeOut, gradienteFormas, gradienteMarca} from './theme';
+import {C, Card, Clip, Spec, Word, easeIn, easeOut, gradienteFormas, gradienteMarca} from './theme';
 
 const {fontFamily} = loadFont('normal', {weights: ['300', '700', '800']});
 
@@ -117,13 +117,42 @@ const Subtitles: React.FC<{spec: Spec; k: number; top: number}> = ({spec, k, top
       <div style={{
         padding: `${10 * k}px ${26 * k}px`, borderRadius: 18 * k, background: C.panel, backdropFilter: 'blur(8px)',
         border: '1px solid rgba(255,255,255,0.14)', boxShadow: '0 8px 24px rgba(0,0,0,0.45)', fontFamily,
-        fontSize: 54 * k, fontWeight: 800, letterSpacing: -0.5 * k, color: C.blanco, whiteSpace: 'nowrap',
+        fontSize: 54 * k * (spec.layout?.subSize ?? 1), fontWeight: 800, letterSpacing: -0.5 * k, color: C.blanco, whiteSpace: 'nowrap',
       }}>
         {g.map((w, i) => (
           <span key={i} style={{color: t >= w.t0 && t < w.t1 ? C.mostaza : C.blanco}}>{w.w}{i < g.length - 1 ? ' ' : ''}</span>
         ))}
       </div>
     </div>
+  );
+};
+
+
+const StockBackground: React.FC<{spec: Spec}> = ({spec}) => {
+  const {fps} = spec;
+  return (
+    <AbsoluteFill style={{background: C.nocheA}}>
+      {(spec.clips ?? []).map((c, i) => (
+        <Sequence key={i} from={Math.round(c.at * fps)} durationInFrames={Math.round(c.dur * fps)}>
+          <ClipView c={c} fps={fps} />
+        </Sequence>
+      ))}
+      {/* velo oscuro para que subtitulos y tarjetas se lean sobre cualquier clip */}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(21,21,43,0.35) 0%, rgba(21,21,43,0.15) 40%, rgba(21,21,43,0.55) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+const ClipView: React.FC<{c: Clip; fps: number}> = ({c, fps}) => {
+  const frame = useCurrentFrame();
+  const n = Math.max(1, Math.round(c.dur * fps));
+  const scale = interpolate(frame, [0, n], [1.0, 1.06], clamp); // push-in lento
+  const fade = interpolate(frame, [0, 6], [0, 1], clamp);
+  return (
+    <AbsoluteFill style={{opacity: fade}}>
+      <OffthreadVideo src={staticFile(c.src)} startFrom={Math.round((c.from ?? 0) * fps)} muted
+        style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${scale})`}} />
+    </AbsoluteFill>
   );
 };
 
@@ -157,14 +186,21 @@ export const Edit: React.FC<{spec: Spec}> = ({spec}) => {
   const {fps} = spec;
   const k = spec.width / 1080;
   const cardTop = spec.layout?.cardTop ?? 50;
-  const subTop = spec.layout?.subTop ?? 70;
+  const subTop = spec.layout?.subTop ?? (spec.mode === 'stock' ? 46 : 70);
   const endF = Math.round(spec.duration * fps);
   return (
     <AbsoluteFill style={{background: C.nocheA}}>
       <Sequence from={0} durationInFrames={endF}>
-        <Zoomed spec={spec}>
-          <OffthreadVideo src={staticFile(spec.video)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-        </Zoomed>
+        {spec.mode === 'stock' ? (
+          <>
+            <StockBackground spec={spec} />
+            {spec.audio && <Audio src={staticFile(spec.audio)} />}
+          </>
+        ) : (
+          <Zoomed spec={spec}>
+            <OffthreadVideo src={staticFile(spec.video as string)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+          </Zoomed>
+        )}
         <LogoPill k={k} />
         {spec.program && <LowerThird k={k} program={spec.program} from={spec.programFrom ?? 0} fps={fps} />}
         {spec.cards.map((c, i) => <CardView key={i} c={c} k={k} fps={fps} top={cardTop} />)}

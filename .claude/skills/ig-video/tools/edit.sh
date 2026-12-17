@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
+# Modo stock: STOCK_CLIPS=clips.txt edit.sh voz.mp3 guion.txt tarjetas.txt "Programa" 26 "(+57) 304 623 7996" nombre [words.json]
 # Uso: edit.sh vocero.mp4 guion.txt tarjetas.txt "Nombre del programa" 26 "(+57) 304 623 7996" nombre_salida [words.json]
 set -euo pipefail
 V="$1"; G="$2"; T="$3"; PROG="$4"; PFROM="$5"; WA="$6"; NAME="$7"; WORDS="${8:-}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
-ARGS=(--video "$V" --script "$G" --cards "$T" --program "$PROG" --program-from "$PFROM" --whatsapp "$WA")
+if [ -n "${STOCK_CLIPS:-}" ]; then ARGS=(--audio "$V" --clips "$STOCK_CLIPS" --size "${STOCK_SIZE:-1080x1920}" --script "$G"); else ARGS=(--video "$V" --script "$G"); fi
+ARGS+=(--cards "$T" --program "$PROG" --program-from "$PFROM" --whatsapp "$WA")
 [ -n "$WORDS" ] && ARGS+=(--words "$WORDS")
 python3 "$HERE/make_spec.py" "${ARGS[@]}"
 cd "$HERE/../remotion"

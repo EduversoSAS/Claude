@@ -54,6 +54,16 @@ bash ../tools/edit.sh <vocero.mp4> guion.txt tarjetas.txt "Nombre del servicio" 
 - Antes de entregar, genere 3 imágenes fijas (`npx remotion still src/index.ts Edit salida.png --frame=N --browser-executable=/opt/pw-browsers/chromium`) y **míralas**: tarjetas fuera de la cara, textos legibles, subtítulos dentro del cuadro, cierre con eslogan y número.
 - La zona segura (nada en y<230 ni y>1440 en 1080×1920) aplica a lo que no sea el cierre; si algo choca con la interfaz de Instagram, súbalo con `layout.subTop`/`cardTop` en `edit.json`.
 
+## Modo B: video de stock con voz en off (sin vocero)
+
+Para cuando no hay vocero (ver "Formato B" en `voice.md`). Reemplaza el Paso A.
+
+1. **Voz en off:** audio del guion con la voz "Diego 5" (HeyGen sin avatar) o una muestra en otro servicio de voz. Un `.mp3` o `.wav`.
+2. **Clips de stock:** busque y descargue un clip por idea (3 a 6 s). Fuentes: Freepik (con la clave API de la cuenta, pendiente de conectar), o Pexels/Pixabay. Escenas sin personas reconocibles y sin diplomas ni sellos oficiales. Anote fuente e ID de cada clip.
+3. **`clips.txt`:** una línea por clip: `inicio_s|ruta/clip.mp4|recorte_inicial_s`. El inicio de cada clip coincide con el cambio de idea del guion.
+4. **Render:** `STOCK_CLIPS=clips.txt [STOCK_SIZE=1080x1350] bash ../tools/edit.sh voz.mp3 guion.txt tarjetas.txt "Programa" <seg> "(+57) 304 623 7996" nombre [words.json]`. El editor pone los clips en silencio, la voz en off, subtítulos grandes al centro, tarjetas, velo oscuro, push-in lento y el cierre de marca. Sin zoom a los ojos.
+5. **Revisión:** igual que en el modo vocero: imágenes fijas de al menos tres momentos y del cierre antes de entregar. Entregue los dos MP4 y la lista de clips con su fuente.
+
 ## Entrega
 
 Rutas de los dos MP4, resumen de escenas (qué, dónde, cuándo), decisiones creativas y suposiciones. Sea honesto: no se puede oír el audio, los niveles de efectos son conservadores y se ofrece ajustarlos; los tiempos de subtítulos sin Whisper son aproximados.

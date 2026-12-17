@@ -61,7 +61,10 @@ def distribute(text_lines, t0, t1):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--video', required=True)
+    ap.add_argument('--video')
+    ap.add_argument('--audio', help='modo stock: voz en off (mp3/wav) en lugar del video del vocero')
+    ap.add_argument('--clips', help='modo stock: archivo con lineas inicio_s|clip.mp4|recorte_inicial_s')
+    ap.add_argument('--size', default='1080x1920', help='modo stock: ancho x alto (4:5 = 1080x1350)')
     ap.add_argument('--script', required=True)
     ap.add_argument('--cards', required=True)
     ap.add_argument('--program')
@@ -72,9 +75,22 @@ def main():
     ap.add_argument('--no-slogan', action='store_true')
     a = ap.parse_args()
 
-    w, h, fps, dur = probe(a.video)
     os.makedirs(PUB, exist_ok=True)
-    shutil.copy(a.video, os.path.join(PUB, 'vocero.mp4'))
+    stock = bool(a.audio)
+    if stock:
+        if not a.clips:
+            sys.exit('modo stock: falta --clips')
+        w, h = map(int, a.size.split('x'))
+        fps = 30
+        dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', a.audio]).decode())
+        ext = os.path.splitext(a.audio)[1]
+        shutil.copy(a.audio, os.path.join(PUB, 'voz' + ext))
+        a.video = a.audio  # para detectar el rango de voz
+    else:
+        if not a.video:
+            sys.exit('falta --video (vocero) o --audio y --clips (stock)')
+        w, h, fps, dur = probe(a.video)
+        shutil.copy(a.video, os.path.join(PUB, 'vocero.mp4'))
 
     lines = [l.strip() for l in open(a.script, encoding='utf-8') if l.strip()]
     if a.words:
@@ -100,9 +116,25 @@ def main():
         cards.append(c)
 
     # Punch de zoom suave en las tarjetas con dato clave (toma continua: push-in motivado, no mecanico).
-    zooms = [{'at': c['at'], 'dur': min(c['dur'] + 0.6, 3.0), 'scale': 1.07} for c in cards if c['accent']]
+    clips = []
+    if stock:
+        os.makedirs(os.path.join(PUB, 'clips'), exist_ok=True)
+        rows = []
+        for raw in open(a.clips, encoding='utf-8'):
+            if not raw.strip() or raw.startswith('#'):
+                continue
+            p = [x.strip() for x in raw.split('|')]
+            rows.append((float(p[0]), p[1], float(p[2]) if len(p) > 2 and p[2] else 0.0))
+        for i, (at, f, fr) in enumerate(rows):
+            end = rows[i + 1][0] if i + 1 < len(rows) else dur
+            name = 'clips/' + os.path.basename(f)
+            shutil.copy(f, os.path.join(PUB, name))
+            clips.append({'at': at, 'dur': round(end - at + 0.15, 3), 'src': name, 'from': fr})
+    zooms = [] if stock else [{'at': c['at'], 'dur': min(c['dur'] + 0.6, 3.0), 'scale': 1.07} for c in cards if c['accent']]
 
-    spec = {'video': 'vocero.mp4', 'fps': fps, 'width': w, 'height': h, 'duration': round(dur, 3),
+    spec = {'video': None if stock else 'vocero.mp4', 'mode': 'stock' if stock else 'vocero', 'clips': clips,
+            'audio': ('voz' + os.path.splitext(a.audio)[1]) if stock else None,
+            'layout': {'subTop': 40, 'subSize': 1.25, 'cardTop': 58} if stock else None, 'fps': fps, 'width': w, 'height': h, 'duration': round(dur, 3),
             'program': a.program, 'programFrom': a.program_from, 'words': words, 'cards': cards, 'zooms': zooms,
             'closing': {'dur': a.closing, 'whatsapp': a.whatsapp, 'slogan': not a.no_slogan}}
     out = os.path.join(PUB, 'edit.json')
