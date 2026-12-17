@@ -77,6 +77,21 @@ accounts, through Instagram's own tools and approved partners. Bulk DMing
 people who did not interact is not, and it is what gets accounts restricted.
 The rule is simple: **they act first, then you reply.**
 
+## Marca @iedigital (obligatorio, manda sobre cualquier estilo genérico de esta skill)
+
+Antes de escribir, lea `~/.claude/instagram/voice.md`: voz, reglas de "Off limits", la identidad visual (manual M-GI-02) y
+los archivos de `.claude/instagram/brand/`. Todo lo que se vea en pantalla lleva la marca.
+
+- **Texto:** "usted" en singular y con tono cercano ("¿No terminó su bachillerato?"), español de Colombia, "100%" con número. Esto reemplaza el "tú" de los ejemplos de arriba. Sin tarifas, fechas de inicio ni promesas de empleo.
+- **Fondos y colores:** fondos azul marino #1B6386 o blanco; aguamarina #178192 de apoyo; mostaza #DD9F23 solo como etiqueta o resalte; coral #CA5C49 solo para el dato clave. El blanco siempre presente. Tipografía Raleway (primera palabra en ExtraBold, el resto en Light).
+- **Primer cuadro:** persona real o mano (estudiante, docente, vocero) cuando se tenga; si no hay foto ni video, fondo azul con el logo y el dato clave. No inventar personas ni testimonios: solo los autorizados en `voice.md`.
+- **Logo:** pequeño y fijo, arriba a la izquierda, **por debajo de y=260** (la zona de arriba la ocupa Instagram), con área de protección. Fondo azul: `logo-color-texto-blanco.webp`. Fondo blanco: `logo-horizontal-azul.png`. No combinar isotipo y logotipo, ni deformar, rotar o recolorear.
+- **Eslogan:** solo en el último cuadro, tal cual ("EL FUTURO LO DECIDES TÚ / NOSOTROS TE FORMAMOS"; sobre azul, `logo-horizontal-blanco.png`, que es el eslogan en blanco). El eslogan es pieza gráfica: se conserva con "tú" aunque el resto vaya en usted.
+- **Zona segura:** nada de texto ni logo por encima de y=250 ni por debajo de y=1600 (1080×1920).
+- **Stickers:** los de Instagram (encuesta, preguntas, quiz, enlace) no se pueden diseñar ni publicar por API: se ponen a mano en la app. Indíquelos con su texto exacto y en qué cuadro van. El enlace es `https://wa.me/573046237996`.
+- **Cierre:** "Escríbanos por WhatsApp" y (+57) 304 623 7996.
+- **Si se piden las imágenes:** construya cada cuadro como HTML de 1080×1920 (misma plantilla de `../ig-carousel/prueba/carrusel.html`, cambiando solo el tamaño) y exporte PNG; revise al menos el primer y el último cuadro en imagen antes de entregarlos.
+
 ## Output
 
 The frames in order, each with what is on screen, what is said, and which

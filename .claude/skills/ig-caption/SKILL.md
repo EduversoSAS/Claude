@@ -96,6 +96,20 @@ python3 caption.py draft.txt --keywords "client proposals,agency pricing"
 - **Alt text is worth 20 seconds.** For carousels and photos, write it. It is
   read by screen readers and by Instagram.
 
+## Marca @iedigital (obligatorio, manda sobre cualquier estilo genérico de esta skill)
+
+Antes de escribir, lea `~/.claude/instagram/voice.md` (voz, "Off limits", cifras permitidas y la sección de cierre).
+
+- **Tratamiento:** "usted" siempre, español de Colombia. Los captions antiguos de la cuenta usan "tú": no los tome como modelo.
+- **Cifras:** "100%" con número; sin tarifas, fechas de inicio, horarios ni promesas de empleo o ingresos; no decir "estudie cuando quiera".
+- **Quién es:** use "Instituto Educativo Digital" o "IEDigital" y cite `@iedigital`; no mencione la escuela de idiomas (no se promociona). Para validación: la prueba es del ICFES, para mayores de 18 años, se aprueba con 30 sobre 60 y el ICFES entrega el diploma.
+- **Eslogan:** si se cita, tal cual ("El futuro lo decides tú. Nosotros te formamos."), con "tú"; no se reescribe en usted.
+- **Pedido único:** "Escríbanos por WhatsApp" con (+57) 304 623 7996 (en texto el número no es enlace: también va en la bio). Sin enlaces en el caption; el sitio es `iedigital.edu.co` y va en la bio.
+- **Hashtags:** máximo 5 (tope de Instagram), específicos, en la última línea. Los captions antiguos traen 10 o 11: no repetir. Propuesta de marca: `#IEDigital` más los de tema (por ejemplo `#ValidaciónDelBachillerato`, `#ColegioVirtual`).
+- **Emojis:** pocos y funcionales; el linter marca más de 4 por cada 100 caracteres.
+- **Alt text** de cada imagen de carrusel o foto: escríbalo, en usted y sin inventar personas.
+- **Ejecutar siempre** `caption.py` y después revisar a mano lo que el linter, calibrado para inglés, no ve: tuteo, promesas y cifras.
+
 ## The loop
 
 1. Decide Job A or Job B and say which.
