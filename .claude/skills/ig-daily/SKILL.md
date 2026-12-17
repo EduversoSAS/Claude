@@ -21,22 +21,28 @@ Si el usuario dice "saltar", pasa al siguiente sin insistir.
 3. Lee `voice.md`. Si tiene campos "por confirmar" que el paso de hoy necesita
    (ritmo, cámara, CTA), pregunta SOLO eso, una vez, y actualiza el archivo.
 
-## Los pasos del día
+## Método (el mismo de los videos de referencia, adaptado a @iedigital)
 
-1. **Plan del día** (`/ig-plan`): qué publicar hoy, formato y hora, y 5 cuentas con las que interactuar. Pregunta antes: ¿qué pasó ayer, qué métricas tienes? Si pega insights, usa `/ig-audit` primero.
-2. **Idea y reel** (`/ig-reel`): una idea del plan a guion con 3 ganchos puntuados, texto en pantalla y guion cronometrado. Pasa el texto por `/ig-human` antes de mostrarlo.
-2b. **Video** (`/ig-video`): con el guion aprobado, genera el vocero con HeyGen y lo edita con la plantilla de marca; entrega `_editado.mp4` y `_editado_sfx.mp4`. Nada se publica solo.
-3. **Caption** (`/ig-caption`): caption linteado, máximo 5 hashtags, un solo llamado a la acción. Pasa por `/ig-human`.
-4. **Stories** (`/ig-story`): secuencia del día con la historia que mueve a los DM.
-5. **Interacción** (`/ig-comment`): 5 comentarios para cuentas del plan. Pídele al usuario que pegue los posts.
-6. **Respuestas** (`/ig-reply` y `/ig-dm`): si el usuario pega comentarios o mensajes recibidos, redacta respuestas por prioridad.
-7. **Cierre**: resume en 5 líneas lo que se entregó, qué debe publicar el usuario y a qué hora, y qué pegar mañana (métricas del reel de hoy).
+Orden lógico, de lo que ya funciona a lo que se publica: **1) encontrar lo que explotó, 2) convertirlo en guion, caption y carrusel con gancho probado, 3) planificar la semana, 4) responder.** Se adapta la estructura y el gancho, **nunca se copia el contenido de otra cuenta**: se traduce, se aterriza a los servicios de IEDigital y se pasa por las reglas de `voice.md` (usted, sin cifras inventadas, sin promesas de empleo).
 
-## Una vez por semana (lunes o cuando lo pida)
+### Parte A. Lunes o cuando se pida: la semana (una vez por semana)
 
-- `/ig-viral` para el swipe file de la semana (necesita `yt-dlp`, ya instalado en el entorno; si falta: `pip install yt-dlp`).
-- `/ig-repurpose` si hay un video, podcast o clase larga disponible.
-- `/ig-audit` con los insights de la semana.
+A1. **Qué explotó** (`/ig-viral`): reels de cuentas parecidas en tamaño en español y también en inglés, francés o alemán, sobre educación virtual, validación del bachillerato (en inglés: GED, equivalencia de secundaria), técnicos y formación laboral. Para cada uno: multiplicador sobre su propia mediana, fórmula de gancho y por qué funcionó. Resultado: `swipe.md` con 5 a 8 ideas. Las cuentas se leen de forma manual o con las herramientas de Composio (búsqueda por hashtag, con costo que se avisa antes). Nunca se inicia sesión en Instagram en nombre del usuario.
+A2. **Cómo nos fue** (`/ig-audit`): con los insights de la semana, qué repetir y qué dejar.
+A3. **Plan de la semana** (`/ig-plan`): un post por día, 3 reels como mínimo, cada uno con tema, ángulo, formato y número de fórmula de gancho, tomando las ideas de A1. Incluye 5 a 10 cuentas con las que interactuar.
+
+### Parte B. Cada día: producir
+
+1. **Idea y reel** (`/ig-reel`): la idea del día según el plan. 3 ganchos puntuados, guion cronometrado y texto en pantalla. Pasa por `/ig-human`.
+2. **Video** (`/ig-video`): con el guion aprobado, vocero HeyGen (o stock con voz en off) y edición de marca. Entrega `_editado.mp4` y `_editado_sfx.mp4`.
+3. **Caption** (`/ig-caption`): linteado, máximo 5 hashtags, un solo llamado a la acción. Pasa por `/ig-human`.
+4. **Carrusel** (`/ig-carousel`), cuando la idea sea de pasos o de lista: portada, texto por diapositiva y archivos 1080×1350 con la marca.
+5. **Stories** (`/ig-story`): secuencia del día con la historia que mueve a los DM.
+6. **Interacción** (`/ig-comment`): 5 comentarios para cuentas del plan. El usuario pega los posts.
+7. **Respuestas** (`/ig-reply` y `/ig-dm`): si el usuario pega comentarios o mensajes, respuestas por prioridad.
+8. **Cierre**: 5 líneas: qué se entregó, qué debe publicar el usuario y a qué hora, y qué pegar mañana (métricas del reel de hoy).
+
+Si el usuario dice "empecemos la rutina de hoy" un día que no es lunes y no hay plan de la semana, ofrece primero la Parte A (o su versión corta: solo A1 sobre un tema) y luego sigue con la Parte B. Cada paso termina diciendo qué sigue.
 
 ## Reglas
 
